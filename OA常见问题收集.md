@@ -1,194 +1,4 @@
-#OA常见问题处理手册
-
-
-
-## OA用户初次使用，如何进行个人基本信息设置?
-
-###**1、个人信息主要针对用户登录OA系统后在个人事务->控制面板中填写的个人资料信息。与人事管理下的人事档案是有区别的。**
-
-###**2、用户登录系统后点击个人事务->控制面板 ，如图所示：**
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/1a.png)
-
-
-
-1）点开“控制面板”默认进去的是控制面板->界面主题页面，在这里可以自定义主题、背景图片等，其中“消息提醒窗口弹出方式”只会在经典主题下显示，梦幻灵动主题主题不显示，如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/2a.png)
-
-
-
-2）门户设置：“门户设置”中可根据自己的习惯选择适合自己的门户，各门户中内容在“智能门户”或者“管理中心”设置，同时，这是设置的门户只会在梦幻灵动主题下显示，经典主题不显示门户信息。如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/3a.png)
-
-
-
-3）信息中心设置：“信息中心设置”中设置的模块是在经典主题下显示的桌面模块（左右侧），梦幻灵动主题不显示，如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/4c.png)
-
-
-
-4）菜单快捷组：“菜单快捷组”设置的相关模块在经典主题下显示（具体效果见结尾处），如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/5c.png)
-
-
-
-5）Windows快捷组：“Windows快捷组”类似浏览器的收藏的快捷方式，windows快捷组首先在“控制面板”中设置好，然后在windows分类中点击“通达官网”，浏览器就会打开通达官方网站，如果是第一次使用此功能，那么，浏览器需要加载一个插件（通达OA  windows快捷组），此功能目前只在经典主题显示（具体效果见结尾处），梦幻灵动主题不显示，如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/7c.png)
-
-
-
-6）页面收藏夹：“页面收藏夹”类似浏览器的收藏的快捷方式，首先在控制面板中添加收藏地址，然后在经典主题下点开“收藏”（梦幻灵动主题不显示，具体效果见结尾处），单击收藏的记录即可打开相应的网站，如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/9a.png)
-
-
-
-7）个人网址：“个人网址”主要收藏自己常用的网站地址，快捷进入相关网站，该功能在经典主题下显示（具体效果见结尾处）。如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/11c.png)
-
-
-
-8）个人资料：在这里设置自己相关信息，如性别，工作电话，E-mail等，详细信息如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/13c.png)
-
-
-
-9）昵称与头像：在这里设置聊天窗口的头像，和其他人聊天时显示在聊天窗口上，如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/14a.png)
-
-
-
-10）自定义用户组：“自定义用户组”新建好后在精灵显示，主要是对组内用户群发微讯和邮件，如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/15a.png)
-
-
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/16a.png)
-
-
-
-11）人员关注：“人员关注”功能类似QQ好友上线提醒功能，可设置我关注人员，还可显示关注我的人员，如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/17a.png)
-
-
-
-12）我的OA账户：这里主要设置别名，别名会在论坛等模块中显示，其次，查看当前账户部分信息，如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/18a.png)
-
-
-
-13）修改OA密码：此功能用来修改自己登录OA的密码，同时系统会记录修改密码的相关记录，包括时间修改时间、修改IP等，如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/19a.png)
-
-
-
-14）安全日志：记录自己登录OA系统的相关信息，如时间、IP等信息，如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/20a.png)
-
-
-
-15）消息推送设置：“消息推送设置”实现未读微讯，事务提醒转发到Internet邮箱，前提是集成了Internet邮箱才能正常使用此功能（Internet邮箱的集成请见[“如何设置和使用外部邮件”](http://support.tongda2000.com/kb10101005/)），如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/21a.png)
-
-
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/22a.png)
-
-
-
-16）个人设置向导：此功能主要针对刚刚接触我们OA系统的用户，指导用户一些简单的设置，比如设置OA密码、联系方式等，详细信息如图所示：
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/23a.png)
-
-
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/24a.png)
-
-
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/25a.png)
-
-
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/26a.png)
-
-
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/27a.png)
-
-
-
-
-
-![img](http://support.tongda2000.com/kb10101001/images/28a.png)
-
-
-
-​           17）以下是“菜单快捷组”、“windows快捷组”、“页面收藏夹”在经典主题下的显示效果：                    
-
-
-
-  ![img](http://support.tongda2000.com/kb10101001/images/1.png)        ![img](http://support.tongda2000.com/kb10101001/images/2.png)        ![img](http://support.tongda2000.com/kb10101001/images/3.png)                    	
+#OA常见问题处理手册	
 
 
 
@@ -312,6 +122,24 @@ OA系统是基于B/S架构的程序，使用中浏览器也发挥着至关重要
 
 
 
+## 如何解决在个别电脑上浏览器登录和使用OA正常，精灵能登录OA但是导航里显示连接不上mysql的问题？
+
+###**1、个别电脑上浏览器登录和使用OA正常，精灵能登录OA但是导航里显示连接不上mysql：**
+
+
+
+![img](http://support.tongda2000.com/kb11013019/images/1.png)
+
+
+
+###**2、ie缓存导致，清理下ie浏览器缓存，再重新登录精灵即可。如图：**
+
+
+
+![img](http://support.tongda2000.com/kb11013019/images/2.jpg)
+
+
+
 ## 如何解决登陆OA系统提示正在进入OA系统的问题？
 
 在使用OA过程中，个别机器访问OA的时候会出现提示“正在进入OA系统”，具体解决方法如下。
@@ -320,7 +148,7 @@ OA系统是基于B/S架构的程序，使用中浏览器也发挥着至关重要
 
  					   
 
- 					     [![img](http://support.tongda2000.com/kb11019053/images/1a.png)](http://support.tongda2000.com/kb11019053/images/1c.png) 					   
+ [![img](http://support.tongda2000.com/kb11019053/images/1a.png)](http://support.tongda2000.com/kb11019053/images/1c.png) 					   
 
 
 
@@ -365,8 +193,6 @@ OA系统是基于B/S架构的程序，使用中浏览器也发挥着至关重要
 
 
 ![img](http://support.tongda2000.com/kb11016004/images/2c.png)
-
-
 
 
 
@@ -458,8 +284,6 @@ b.所有用户IM都无法登录，服务器上可以登录，可能原因：一�
 
  					   
 
-
-
 ![img](http://support.tongda2000.com/kb11013012/images/2c.png)
 
 
@@ -473,7 +297,6 @@ b.所有用户IM都无法登录，服务器上可以登录，可能原因：一�
 ## 为什么查看不了公共文件柜的附件？
 
 **登录管理员的账号，进入知识管理--公共文件柜设置，找到用户无法查看的文件的文件夹，点击权限设置，检查是否添加访问权限，如没有，添加授权范围即可。**
-
 
 
 ![img](http://support.tongda2000.com/kb11007024/images/1.png)
@@ -533,3 +356,37 @@ b.所有用户IM都无法登录，服务器上可以登录，可能原因：一�
 
 
  					     ![img](http://support.tongda2000.com/kb10101003/images/3c.png) 					   
+
+
+
+## 工作流中，打印界面如何取消底部的网址？
+
+###**1、在工作流模块，打印出的纸质页面，底部有网址。如在菜单->工作流->我的工作，选择流水号为439的工作。如图所示：**
+
+ 					   
+
+![img](http://support.tongda2000.com/kb11004047/images/1a.png)
+
+
+
+###**2、打印流水号为439的工作，底部带有URL地址。如图所示：**
+
+ 					   
+
+![img](http://support.tongda2000.com/kb11004047/images/2a.png)
+
+
+
+###**3、若想要取消URL地址显示，通过浏览器的菜单->文件->页面设置，将页眉页脚中的页脚URL选项调整为空。如图所示：**
+
+ 					   
+
+![img](http://support.tongda2000.com/kb11004047/images/3a.png)
+
+
+
+###**4、再次打印流水号为439的工作，底部无URL地址显示。如图所示：**
+
+ 					   
+
+![img](http://support.tongda2000.com/kb11004047/images/4a.png)

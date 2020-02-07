@@ -63,8 +63,7 @@ Welcome to the iEWayinfo Docs wiki!
 <img src="http://su.bdimg.com/static/superplus/img/logo_white.png" />
 
 ###想点击某个图片进入一个网页,比如我想点击github的icorn然后再进入www.github.com
-[![image]](http://www.github.com/)
-[image]: https://github.githubassets.com/images/modules/site/sponsors/logo-mona.svg
+[![image]](http://www.github.com/)[image]: https://github.githubassets.com/images/modules/site/sponsors/logo-mona.svg
 
 ### 文字被些字符包围
 > 文字被些字符包围

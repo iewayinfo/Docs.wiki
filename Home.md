@@ -64,7 +64,7 @@ Welcome to the iEWayinfo Docs wiki!
 
 ###想点击某个图片进入一个网页,比如我想点击github的icorn然后再进入www.github.com
 [![image]](http://www.github.com/)
-[image]: /images/02.jpg "github-02.jpg"
+[image]: https://github.githubassets.com/images/modules/site/sponsors/logo-mona.svg
 
 ### 文字被些字符包围
 > 文字被些字符包围
